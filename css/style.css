@@ -1,0 +1,33 @@
+div {
+  width: 100vw;
+  height: 20vh;
+}
+
+.parallax {
+  background-image: url('../img/olive-oil_1920.webp');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100vw;
+  height: 20vw;
+
+}
+
+section {
+  background-color:  #faf9ea;
+  padding-inline-start: 1em;
+  padding-inline-end: 3em;
+  padding-top: 2em;
+  padding-bottom: 2em;
+}
+
+h3 {
+  padding-bottom: 0.5em;
+}
+
+header {
+  text-align: center;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
